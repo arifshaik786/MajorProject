@@ -1,0 +1,26 @@
+{
+  "name": "college-management-system",
+  "version": "1.0.0",
+  "description": "College Management Information System (CMIS) - A web-based platform for managing student marks, courses, and fees",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "start": "python -m http.server 8000",
+    "serve": "python -m http.server 8000"
+  },
+  "keywords": [
+    "college",
+    "management",
+    "student",
+    "marks",
+    "courses",
+    "fees",
+    "react"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "python": ">=3.8"
+  }
+}

@@ -1,0 +1,206 @@
+/* Student Marks Styles */
+.marks-container {
+    padding: 20px 0;
+}
+
+.marks-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.marks-header h2 {
+    color: var(--primary-color);
+    font-size: 28px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 200px;
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.search-box button {
+    padding: 10px 20px;
+}
+
+.marks-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--white);
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+.marks-table thead {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.marks-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    border-right: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.marks-table th:last-child {
+    border-right: none;
+}
+
+.marks-table tbody tr {
+    border-bottom: 1px solid var(--border-color);
+    transition: background-color 0.2s ease;
+}
+
+.marks-table tbody tr:hover {
+    background-color: var(--light-bg);
+}
+
+.marks-table td {
+    padding: 15px;
+    color: var(--dark-text);
+}
+
+.marks-table .marks-good {
+    color: var(--success-color);
+    font-weight: 600;
+}
+
+.marks-table .marks-average {
+    color: var(--warning-color);
+    font-weight: 600;
+}
+
+.marks-table .marks-poor {
+    color: var(--danger-color);
+    font-weight: 600;
+}
+
+.marks-cell {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.marks-badge {
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.marks-badge.excellent {
+    background-color: #d5f4e6;
+    color: var(--success-color);
+}
+
+.marks-badge.good {
+    background-color: #d6eaf8;
+    color: var(--secondary-color);
+}
+
+.marks-badge.average {
+    background-color: #fdeaa8;
+    color: var(--warning-color);
+}
+
+.marks-badge.poor {
+    background-color: #fadbd8;
+    color: var(--danger-color);
+}
+
+.no-results {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--light-text);
+    background: var(--white);
+    border-radius: 8px;
+}
+
+.no-results-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    opacity: 0.5;
+}
+
+.marks-summary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.summary-box {
+    background: var(--white);
+    padding: 15px;
+    border-radius: 6px;
+    box-shadow: var(--shadow);
+    border-left: 4px solid var(--secondary-color);
+}
+
+.summary-box.average {
+    border-left-color: var(--secondary-color);
+}
+
+.summary-box.high {
+    border-left-color: var(--success-color);
+}
+
+.summary-box.low {
+    border-left-color: var(--danger-color);
+}
+
+.summary-label {
+    color: var(--light-text);
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.summary-value {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+@media (max-width: 768px) {
+    .marks-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-box input {
+        min-width: 100%;
+    }
+
+    .marks-table {
+        font-size: 12px;
+    }
+
+    .marks-table th,
+    .marks-table td {
+        padding: 10px;
+    }
+
+    .marks-summary {
+        grid-template-columns: 1fr;
+    }
+}
